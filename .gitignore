@@ -1,0 +1,48 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+sysinfo.txt
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.sdf
+*.db
+*.bak
+
+# Asset meta and caches
+MemoryCaptures/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.csproj.user
+*.sln.docstates
+
+# Build artifacts
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Files to track with Git LFS (optional - run `git lfs track "*.psd" "*.wav" "*.mp3" "*.fbx"`)
+# *.psd
+# *.wav
+# *.mp3
+# *.fbx
+
+# Uncomment to ignore user-specific settings
+# UserSettings/
